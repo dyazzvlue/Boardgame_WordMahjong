@@ -1,0 +1,1 @@
+"""Four-seat word tile game."""
